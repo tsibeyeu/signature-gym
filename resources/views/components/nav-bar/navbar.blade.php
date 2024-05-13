@@ -83,10 +83,10 @@
                             <div class="sb-nav-link-icon"><i class="fas fa-tachometer-alt"></i></div>
                             Dashboard
                         </a>
-                        <a class="nav-link" href="index.html">
+                        <!-- <a class="nav-link" href="index.html">
                             <div class="sb-nav-link-icon"><i class="fas fa-dollar-sign"></i></div>
                             Revenue
-                        </a>
+                        </a> -->
                         <a class="nav-link collapsed" href="#" data-bs-toggle="collapse" data-bs-target="#collapseGymManager" aria-expanded="false" aria-controls="collapseLayouts">
                             <div class="sb-nav-link-icon"><i class="fas fa-user-tie"></i></div>
                             Gym Manager
