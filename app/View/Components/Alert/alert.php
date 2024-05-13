@@ -8,12 +8,13 @@ use Illuminate\View\Component;
 
 class alert extends Component
 {
+    public $alert;
     /**
      * Create a new component instance.
      */
-    public function __construct()
+    public function __construct($alert)
     {
-        //
+        $this->alert=$alert;
     }
 
     /**

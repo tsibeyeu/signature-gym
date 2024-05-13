@@ -1,6 +1,6 @@
 @extends('layouts.layout')
 @section('content')
-<x-NavBar.navbar/>
+<x-NavBar.NAVBAR/>
 <x-table.tableitems>
 <x-table-header.table-header>
         Members    <a href="{{route('trainingpackage.create')}}" class="btn btn-primary float-end">Add Member</a>

@@ -6964,7 +6964,8 @@ textarea.form-control-lg {
   opacity: 0.25;
 }
 .brown {
-  background-color:rgba(74, 37, 17, 0.7)
+  background-color: #828282;
+  /* background-color:rgba(74, 37, 17, 0.9) */
 }
 .brown-margin {
   margin-top: 5rem; 

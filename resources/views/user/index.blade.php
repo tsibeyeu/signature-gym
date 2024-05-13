@@ -1,6 +1,6 @@
 @extends('layouts.layout')
 @section('content')
-<x-NavBar.navbar/>
+<x-NavBar.NAVBAR/>
 <div id="layoutSidenav_content">
             <main>
                 <div class="container-fluid px-4 mt-5">

@@ -24,7 +24,9 @@ class CoacheController extends Controller
          $coache->expertise=$request->expertise;
          $coache->save();
          $coaches=Coache::all();
-        return view('coache.index',compact('coaches'));
+         return view('coache.index', compact('coaches'), ['success' => 'Coache created successfully.']);
+      //   return redirect()->route('room')->with(['success'=> 'Room created  successfully.']);
+
      }
     
      function edit(Request $request) {
