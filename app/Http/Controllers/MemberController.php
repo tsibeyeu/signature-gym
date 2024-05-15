@@ -19,7 +19,6 @@ class MemberController extends Controller
     
      function create(Request $request ) {
         $training_package_id = $request->trainingpackage_id ;
-        
         $membershipTypes=MembershipType::all();
         $coaches=Coache::all();
         $packageSessions=PackageSession::all();
@@ -42,6 +41,7 @@ class MemberController extends Controller
             $memberTrainingPackage->join_date = $request->join_date ;
             $memberTrainingPackage->expire_date = $request->expire_date ;
             $trainingPackage=TrainingPackage::find($request->training_package_id);
+           
             $membershipType=MembershipType::find($request->membershipType_id);
             $membershipPrice=$membershipType->price;
             $packagePrice=$trainingPackage->price;
@@ -53,8 +53,8 @@ class MemberController extends Controller
             $memberTrainingPackage->price = $priceWithPackage + $membershipPrice;
             $memberTrainingPackage->save();
          }
-         $members=Member::all();
-        return view('member.index',compact('members'));
+         return redirect()->route('member.index')->with(['success'=> 'Member created  successfully.']);
+
      }
     
      function edit(Request $request) {
@@ -70,15 +70,15 @@ class MemberController extends Controller
         $member->phone_number=$request->phone_number;
         $member->address=$request->address;
         $member->save();
-        $members=Member::all();
-        return view('member.index',compact('members'));
+        return redirect()->route('member.index')->with(['success'=> 'Member updated  successfully.']);
+
      } 
     
      function destroy(Request $request) {
         $member=Member::find($request->input('member_id'));
         $member->delete();
-        $members=Member::all();
-        return view('member.index',compact('members'));
+        return redirect()->route('member.index')->with(['success'=> 'Member deleted  successfully.']);
+
     
      }
 }

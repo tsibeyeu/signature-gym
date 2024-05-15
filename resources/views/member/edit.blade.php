@@ -40,7 +40,7 @@
                                         <input type="text" id="package" name="address" class="form-control" value="{{$member->address}}" required />
                                     </div>
                                     <div>
-                                        <button class="btn btn-primary" type="submit">store</button>
+                                        <button class="btn btn-primary" type="submit">save change</button>
                                     </div>
                                 </form>
                             </div>

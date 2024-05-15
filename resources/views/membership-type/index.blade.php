@@ -30,7 +30,7 @@
                 @csrf
                 @method('DELETE')
                 <input type="hidden" name="membershipType_id" value="{{$membershipType->id}}"/>
-                <button type="submit"class="btn btn-danger btn-sm delete btn-flat"><i class='fa fa-trash'></</button>
+                <button  onclick="return confirm('Are you sure you want to delete this Membership type?')"  type="submit"class="btn btn-danger btn-sm delete btn-flat"><i class='fa fa-trash'></</button>
             </form>
             </td>
            

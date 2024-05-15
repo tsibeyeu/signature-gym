@@ -20,10 +20,9 @@ class PackageSessionController extends Controller
          $packageSession=new PackageSession();
          $packageSession->name=$request->name;
          $packageSession->description=$request->description;
-         
          $packageSession->save();
-         $packageSessions=PackageSession::all();
-        return view('packageSession.index',compact('packageSessions'));
+         return redirect()->route('packagesession.index')->with(['success'=> 'Package Session created successfully.']);
+
      }
     
      function edit(Request $request) {
@@ -36,17 +35,14 @@ class PackageSessionController extends Controller
         $packageSession=PackageSession::find($request->input('packageSession_id'));
         $packageSession->name=$request->name;
         $packageSession->description=$request->description;
-       
         $packageSession->save();
-        $packageSessions=PackageSession::all();
-        return view('packageSession.index',compact('packageSessions'));
+        return redirect()->route('packagesession.index')->with(['success'=> 'Package Session updated successfully.']);
+
      } 
     
      function destroy(Request $request) {
         $packageSession=PackageSession::find($request->input('packageSession_id'));
         $packageSession->delete();
-        $packageSessions=PackageSession::all();
-        return view('packageSession.index',compact('packageSessions'));
-    
+        return redirect()->route('packagesession.index')->with(['success'=> 'Package Session deleted successfully.']);
      }
 }

@@ -141,14 +141,14 @@
                                 <a class="nav-link" href="{{route('packagesession.index')}}">View Session</a>
                             </nav>
                         </div>
-                        <a class="nav-link" href="charts.html">
+                        <!-- <a class="nav-link" href="charts.html">
                             <div class="sb-nav-link-icon"><i class="fas fa-user-check"></i></div>
                             Coache Attendance
                         </a>
                         <a class="nav-link" href="charts.html">
                             <div class="sb-nav-link-icon"><i class="fas fa-user-check"></i></div>
                             Member Attendance
-                        </a>
+                        </a> -->
                     </div>
                 </div>
                 

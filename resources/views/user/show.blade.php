@@ -34,7 +34,7 @@
                 @csrf
                 @method('DELETE')
                 <input type="hidden" name="manager_id" value="{{$manager->id}}"/>
-                <button class="btn btn-danger btn-sm delete btn-flat" type="submit" ><i class='fa fa-trash'></i></button>
+                <button  onclick="return confirm('Are you sure you want to delete this Manager?')"  class="btn btn-danger btn-sm delete btn-flat" type="submit" ><i class='fa fa-trash'></i></button>
             </form>
             </td>
            

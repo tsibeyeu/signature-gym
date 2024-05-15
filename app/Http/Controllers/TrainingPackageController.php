@@ -23,8 +23,7 @@ class TrainingPackageController extends Controller
     $trainingPackage->description=$request->description;
     $trainingPackage->price=$request->price;
     $trainingPackage->save();
-    $trainingPackages=TrainingPackage::all();
-    return view('training-package.index',compact('trainingPackages'));
+    return redirect()->route('trainingpackage.index')->with(['success'=> 'Training Package created successfully.']);
  }
 
  function edit(Request $request) {
@@ -40,14 +39,16 @@ class TrainingPackageController extends Controller
     $traiingpackage->description=$request->description;
     $traiingpackage->price=$request->price;
     $traiingpackage->save();
-    return view('training-package.index',compact('trainingPackages'));
+    return redirect()->route('trainingpackage.index')->with(['success'=> 'Training Package updated successfully.']);
+
  } 
 
  function destroy(Request $request) {
     $traiingpackage=TrainingPackage::find($request->input('trainingpackage_id'));
     $traiingpackage->delete();
     $trainingPackages=TrainingPackage::all();
-    return view('training-package.index',compact('trainingPackages'));
+    return redirect()->route('trainingpackage.index')->with(['success'=> 'Training Package deleted successfully.']);
+
 
  }
 }

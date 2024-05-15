@@ -3,7 +3,7 @@
 <x-NavBar.NAVBAR/>
 <x-table.tableitems>
 <x-table-header.table-header>
-        Members    <a href="{{route('trainingpackage.create')}}" class="btn btn-primary float-end">Add Member</a>
+        Members    
     </x-table-header.table-header>
  <div class="container-fluid px-4">
     <div class="card-body">
@@ -47,7 +47,7 @@
                 @csrf
                 @method('DELETE')
                 <input type="hidden" name="member_id" value="{{$member->id}}"/>
-                <button class="btn btn-danger btn-sm delete btn-flat" type="submit" ><i class='fa fa-trash'></i></button>
+                <button  onclick="return confirm('Are you sure you want to delete this Member?')"  class="btn btn-danger btn-sm delete btn-flat" type="submit" ><i class='fa fa-trash'></i></button>
             </form>
             </td>
            

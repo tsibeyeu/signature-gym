@@ -23,9 +23,7 @@ class CoacheController extends Controller
          $coache->phone_number=$request->phone_number;
          $coache->expertise=$request->expertise;
          $coache->save();
-         $coaches=Coache::all();
-         return view('coache.index', compact('coaches'), ['success' => 'Coache created successfully.']);
-      //   return redirect()->route('room')->with(['success'=> 'Room created  successfully.']);
+        return redirect()->route('coache.index')->with(['success'=> 'Coache created  successfully.']);
 
      }
     
@@ -43,14 +41,16 @@ class CoacheController extends Controller
         $coache->expertise=$request->expertise;
         $coache->save();
         $coaches=Coache::all();
-        return view('coache.index',compact('coaches'));
+        return redirect()->route('coache.index')->with(['success'=> 'Coache updated  successfully.']);
+
      } 
     
      function destroy(Request $request) {
         $coache=Coache::find($request->input('coache_id'));
         $coache->delete();
         $coaches=Coache::all();
-        return view('coache.index',compact('coaches'));
+        return redirect()->route('coache.index')->with(['success'=> 'Coache deleted  successfully.']);
+
     
      }
 }

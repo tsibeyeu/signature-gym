@@ -38,7 +38,7 @@
                 @csrf
                 @method('DELETE')
                 <input type="hidden" name="trainingpackage_id" value="{{$trainingPackage->id}}"/>
-                <button type="submit" class="btn btn-danger btn-sm delete btn-flat"><i class='fa fa-trash-alt'></i></</button>
+                <button  onclick="return confirm('Are you sure you want to delete this Training Package?')"  type="submit" class="btn btn-danger btn-sm delete btn-flat"><i class='fa fa-trash-alt'></i></</button>
             </form>
             </td>
            

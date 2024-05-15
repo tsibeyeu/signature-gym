@@ -37,7 +37,7 @@
                                     </div>
                                    
                                     <div>
-                                        <button class="btn btn-primary" type="submit">update</button>
+                                        <button class="btn btn-primary" type="submit">save change</button>
                                     </div>
                                 </form>
                             </div>

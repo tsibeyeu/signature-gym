@@ -69,7 +69,7 @@
                                  <div class="row mb-3">
                                    
                                  <div class="col-md-9">
-                                        <label for="member"> package sessionp</label>
+                                        <label for="member"> package session</label>
                                         <select name="package_session_id" id="member" class="form-control">
                                         <option value="" selected disabled>- Select -</option>
                                             @foreach($packageSessions as $packageSession)

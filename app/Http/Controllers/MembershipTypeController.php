@@ -21,8 +21,8 @@ class MembershipTypeController extends Controller
         $membershipType->name=$request->name;
         $membershipType->price=$request->price;
         $membershipType->save();
-        $membershipTypes=MembershipType::all();
-        return view('membership-type.index',compact('membershipTypes'));
+        return redirect()->route('membershipType.index')->with(['success'=> 'MembershipType create successfully.']);
+
      }
     
      function edit(Request $request) {
@@ -36,15 +36,13 @@ class MembershipTypeController extends Controller
         $membershipType->name=$request->name;
         $membershipType->price=$request->price;
         $membershipType->save();
-        $membershipTypes=MembershipType::all();
-        return view('membership-type.index',compact('membershipTypes'));
+        return redirect()->route('membershipType.index')->with(['success'=> 'MembershipType updated  successfully.']);
      } 
     
      function destroy(Request $request) {
         $membershipType=MembershipType::find($request->input('membershipType_id'));
         $membershipType->delete();
-        $membershipTypes=MembershipType::all();
-        return view('membership-type.index',compact('membershipTypes'));
+        return redirect()->route('membershipType.index')->with(['success'=> 'MembershipType deleted  successfully.']);
     
      }
 }
