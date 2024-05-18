@@ -6964,12 +6964,14 @@ textarea.form-control-lg {
   opacity: 0.25;
 }
 .brown {
-  background-color: #828282;
+  /* background-color: #828282; */
+  background-color: #000;
   /* background-color:rgba(74, 37, 17, 0.9) */
 }
 .brown-margin {
   margin-top: 5rem; 
   color: #fdfdfe;
+  
 }
 .brown-hieght{
   height: 20rem;
@@ -6978,15 +6980,33 @@ textarea.form-control-lg {
 }
 .btn-submit{
   margin-left: 2.3rem;
-  background-color:#532915;
-  color: #fff; 
+  /* background-color:#532915; */
+  background-color:#fff;
+  color: #000; 
 }
-.logo-text{
+.text-font{
+  font-family: 'Open Sans', sans-serif; 
+}
+.id-style{
+  /* position: fixed; */
+                       left:0;
+                       right:0;
+                       padding-bottom:0.4rem;
+                       display:block; 
+                       margin-left:10px;
+                       margin-top:13px; 
+                       font-size:1.5rem;
+                       color:rgb(195, 195, 195);
+                       border-bottom-width:1px; 
+                       border-bottom-style:solid; 
+                       border-bottom-color:rgba(228, 228, 228,0.4);
+}
+/* .logo-text{
   background-image: linear-gradient(to right,rgba(74, 37, 17, 1),#532915);
   -webkit-background-clip: text;
   color: transparent;
   font-family:monospace;
-}
+} */
 .link-password a{
   color: #f0f0f0;
   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;

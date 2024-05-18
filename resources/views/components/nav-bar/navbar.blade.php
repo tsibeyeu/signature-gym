@@ -23,7 +23,9 @@
                 <img  src="{{ asset('gym.jpg') }}" alt="icon" style="width: 40px;  border: 1px solid #ccc; border-radius: 50%;">
             </div>
                 <a style="text-decoration:none;
-                          font-size:1rem; color:rgb(22,228,228);" 
+                          font-size:1rem; color:rgb(71, 70, 70);
+                       "
+                       
                           class="ms-auto ms-md-0 me-3 me-lg-4 " 
                            href="#">
                            {{ auth()->user()->name }}
@@ -41,18 +43,7 @@
         <div id="layoutSidenav_nav">
             <nav class="sb-sidenav accordion sb-sidenav-dark" id="sidenavAccordion">
                 <a class="navbar-brand ps-3 mb-12 gym-nav navbar-dark bg-dark" >
-                       <span style="
-                       postion:fixed;
-                       left:0;
-                       right:0;
-                       padding-bottom:0.4rem;
-                       display:block; 
-                       margin-left:10px;
-                       margin-top:13px; 
-                       font-size:1.5rem;
-                       border-bottom-width:1px; 
-                       border-bottom-style:solid; 
-                       border-bottom-color:rgba(228, 228, 228,0.4);
+                       <span class="text-font id-style" 
                        ">My-Digital ID</span>
                        <div style=" 
                              margin-top:0.2rem;
@@ -61,9 +52,10 @@
                            <img style="width: 40px; 
                               border-radius: 50%; display: 
                               inline-block; text-align: center;
+                              
                                border-bottom: 1px solid #ccc; 
                                margin-top:10px;" src="{{ asset('gym.jpg') }}"    alt=""> 
-                           <span style="width:1px;  display:inline-block; ">
+                           <span style="width:1px;  display:inline-block; color:rgb(204, 195, 195);" class="text-font">
                            Signature Residence
                         </span>
                        </div>
@@ -81,7 +73,10 @@
                         </div>
                         <a class="nav-link mt" href="{{route('user.dashboard')}}">
                             <div class="sb-nav-link-icon"><i class="fas fa-tachometer-alt"></i></div>
-                            Dashboard
+                            <span class="text-font">
+
+                                Dashboard
+                            </span>
                         </a>
                         <!-- <a class="nav-link" href="index.html">
                             <div class="sb-nav-link-icon"><i class="fas fa-dollar-sign"></i></div>
@@ -89,7 +84,10 @@
                         </a> -->
                         <a class="nav-link collapsed" href="#" data-bs-toggle="collapse" data-bs-target="#collapseGymManager" aria-expanded="false" aria-controls="collapseLayouts">
                             <div class="sb-nav-link-icon"><i class="fas fa-user-tie"></i></div>
-                            Gym Manager
+                            <span class="text-font">
+
+                                Gym Manager
+                            </span>
                             <div class="sb-sidenav-collapse-arrow"><i class="fas fa-angle-down"></i></div>
                         </a>
                         <div class="collapse" id="collapseGymManager" aria-labelledby="headingOne" data-bs-parent="#sidenavAccordion">
@@ -99,7 +97,10 @@
                         </div>
                         <a class="nav-link collapsed" href="#" data-bs-toggle="collapse" data-bs-target="#collapseCoaches" aria-expanded="false" aria-controls="collapseLayouts">
                             <div class="sb-nav-link-icon"><i class="fas fa-user-tie"></i></div>
-                            Coaches
+                            <span class="text-font">
+
+                                Coaches
+                            </span>
                             <div class="sb-sidenav-collapse-arrow"><i class="fas fa-angle-down"></i></div>
                         </a>
                         <div class="collapse" id="collapseCoaches" aria-labelledby="headingOne" data-bs-parent="#sidenavAccordion">
@@ -110,35 +111,44 @@
                         </div>
                         <a class="nav-link collapsed" href="#" data-bs-toggle="collapse" data-bs-target="#collapseUsers" aria-expanded="false" aria-controls="collapseLayouts">
                             <div class="sb-nav-link-icon"><i class="fas fa-users"></i></div>
-                            Member
+                            <span class="text-font">
+
+                                Member
+                            </span>
                             <div class="sb-sidenav-collapse-arrow"><i class="fas fa-angle-down"></i></div>
                         </a>
                         <div class="collapse" id="collapseUsers" aria-labelledby="headingOne" data-bs-parent="#sidenavAccordion">
                             <nav class="sb-sidenav-menu-nested nav">
-                                <a class="nav-link" href="{{route('member.index')}}">View Member</a>
-                                <a class="nav-link" href="{{route('membershipType.index')}}">View MembershipType</a>
+                                <a class="nav-link text-font" href="{{route('member.index')}}">View Member</a>
+                                <a class="nav-link text-font" href="{{route('membershipType.index')}}">View MembershipType</a>
                                 
                             </nav>
                         </div>
                         <a class="nav-link collapsed" href="#" data-bs-toggle="collapse" data-bs-target="#collapseTrainingPackages" aria-expanded="false" aria-controls="collapseLayouts">
                             <div class="sb-nav-link-icon"><i class="fas fa-box-open"></i></div>
-                            Training Package
+                            <span class="text-font">
+
+                                Training Package
+                            </span>
                             <div class="sb-sidenav-collapse-arrow"><i class="fas fa-angle-down"></i></div>
                         </a>
                         <div class="collapse" id="collapseTrainingPackages" aria-labelledby="headingOne" data-bs-parent="#sidenavAccordion">
                             <nav class="sb-sidenav-menu-nested nav">
-                                <a class="nav-link" href="{{route('trainingpackage.index')}}">View Package</a>
+                                <a class="nav-link text-font" href="{{route('trainingpackage.index')}}">View Package</a>
                                
                             </nav>
                         </div>
                         <a class="nav-link collapsed" href="#" data-bs-toggle="collapse" data-bs-target="#collapseTrainingSessions" aria-expanded="false" aria-controls="collapseLayouts">
                             <div class="sb-nav-link-icon"><i class="fas fa-chalkboard-teacher"></i></div>
-                            Training Session
+                            <span class="text-font">
+
+                                Training Session
+                            </span>
                             <div class="sb-sidenav-collapse-arrow"><i class="fas fa-angle-down"></i></div>
                         </a>
                         <div class="collapse" id="collapseTrainingSessions" aria-labelledby="headingOne" data-bs-parent="#sidenavAccordion">
                             <nav class="sb-sidenav-menu-nested nav">
-                                <a class="nav-link" href="{{route('packagesession.index')}}">View Session</a>
+                                <a class="nav-link text-font" href="{{route('packagesession.index')}}">View Session</a>
                             </nav>
                         </div>
                         <!-- <a class="nav-link" href="charts.html">

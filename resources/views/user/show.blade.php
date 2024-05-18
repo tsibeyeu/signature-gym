@@ -12,7 +12,7 @@
         <tr>
             <th>Name</th>
             <th>Email</th>
-            <th>PhoneNumber</th>
+            <th>Phone number</th>
             <th>Action</th>
             <th>Action</th>
         </tr>

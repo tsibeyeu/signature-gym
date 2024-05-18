@@ -1,6 +1,7 @@
 @extends('layouts.layout')
 @section('content')
-<x-NavBar.NAVBAR/>
+<x-nav-bar.NAVBAR/>
+
 <x-table.tableitems>
 <x-table-header.table-header>
         Package Sessions   <a href="{{route('packagesession.create')}}" class="btn btn-primary float-end">Add Session</a>
@@ -11,9 +12,9 @@
     <thead>
         <tr>
             <th>Name</th>
-            <th>description</th>
-            <th>Update</th>
-            <th>Delete</th>
+            <th>Description</th>
+            <th>Action</th>
+            <th>Action</th>
         </tr>
     </thead>
     <tbody>

@@ -1,6 +1,7 @@
 @extends('layouts.layout')
 @section('content')
-<x-NavBar.NAVBAR/>
+<x-nav-bar.NAVBAR/>
+
 <x-table.tableitems>
 
 <x-table-header.table-header>
@@ -13,10 +14,10 @@
         <tr>
             <th>Name</th>
             <th>Email</th>
-            <th>PhoneNumber</th>
+            <th>Phone number</th>
             <th>Expertise</th>
-            <th>Update</th>
-            <th>Delete</th>
+            <th>Action</th>
+            <th>Action</th>
         </tr>
     </thead>
     <tbody>

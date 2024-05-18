@@ -43,8 +43,8 @@
                                                     </div>
                                                     <div class="row mb-3">
                                                     <div class="col-md-9">
-                                                        <label for="mobile_number">phone number</label>
-                                                        <input class="form-control"  name="phone_number" id="mobile_number" type="tel" required />
+                                                        <label for="mobile_number">Phone number</label>
+                                                        <input class="form-control"  name="phone_number" id="mobile_number" type="number" required />
                                                     </div>
                                                     </div>
                                                     <div class="row mb-3">
@@ -55,7 +55,7 @@
                                                     </div>
                                                     <div class="row mb-3">
                                                     <div class="col-md-9">
-                                                        <label for="type">membershipType</label>
+                                                        <label for="type">Membership Type</label>
                                                         <select name="membershipType_id" id="member" class="form-control">
                                                         <option value="" selected disabled>- Select -</option>
                                             @foreach($membershipTypes as $membershipType)
@@ -64,12 +64,11 @@
                                         </select>
                                                     </div>
                                                     </div> 
-                                                    
                                                     </div>
                                  <div class="row mb-3">
                                    
                                  <div class="col-md-9">
-                                        <label for="member"> package session</label>
+                                        <label for="member"> Package session</label>
                                         <select name="package_session_id" id="member" class="form-control">
                                         <option value="" selected disabled>- Select -</option>
                                             @foreach($packageSessions as $packageSession)

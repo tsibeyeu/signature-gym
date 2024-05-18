@@ -27,15 +27,15 @@
                                     </div>
                                     <div class="mb-3">
                                         <label for="coache">email</label>
-                                        <input type="text" id="coache" name="email" class="form-control" required />
+                                        <input type="email" id="coache" name="email" class="form-control" required />
                                     </div>
                                     <div class="mb-3">
                                         <label for="coache"> phone number</label>
-                                        <input type="text" id="coache" name="phone_number" class="form-control" required />
+                                        <input type="number" id="coache" name="phone_number" class="form-control" required />
                                     </div>
                                     <div class="mb-3">
                                         <label for="coache"> expertise</label>
-                                        <input type="text" id="coache" name="expertise" class="form-control" required />
+                                        <textarea cols="2" type="text" id="coache" name="expertise" class="form-control" required ></textarea>
                                     </div>
                                     <div>
                                         <button class="btn btn-primary" type="submit">store</button>

@@ -1,6 +1,6 @@
 @extends('layouts.layout')
 @section('content')
-<x-NavBar.NAVBAR/>
+<x-nav-bar.NAVBAR/>
 <div id="layoutSidenav_content">
             <main>
                 <div class="container-fluid px-4 mt-5">
@@ -22,12 +22,12 @@
                                 <div class="card-body " style="margin-top:-0.7rem" >
                                     <span style="font-size:2rem;" >25</span>
                                     <div style=" margin-top:2rem display:inline-block;" >
-                                        Branches
+                                        Session 
                                     </div>   
                                 </div>
                                 <div   style="display:inline; margin-left:10rem; margin-top:-5.5rem; margin-bottom:2rem;  
                                    font-size:2.5rem;">
-                                  <span ><i class="fas fa-city"></i></span>  
+                                  <span ><i class="fas fa-chalkboard-teacher"></i></span>  
                                 </div>
                             </div> 
                         </div>
@@ -37,12 +37,12 @@
                                     <span style="font-size:2rem;" >24</span>
                                     
                                         <div style=" margin-top:2rem display:inline-block;">
-                                            Branche Manager
+                                            Packages
                                         </div>   
                                     </div>
                                     <div style="display:inline; margin-left:10rem; margin-top:-5.5rem; margin-bottom:2rem;  
                                    font-size:2.5rem;">
-                                    <span><i class="fas fa-user-tie"></i></span>  
+                                    <span><i class="fas fa-box-open"></i></span>  
                                 </div>
                             </div> 
                         </div>
@@ -51,12 +51,12 @@
                                 <div class="card-body" style="margin-top:-0.7rem">
                                     <span style="font-size:2rem;">50</span>
                                     <div style=" margin-top:2rem display:inline-block;">
-                                        Gyms
+                                        Member
                                     </div>   
                                 </div>
                                 <div  style="display:inline; margin-left:10rem; margin-top:-5.5rem; margin-bottom:2rem;  
                                    font-size:2.5rem;">
-                                  <span><i class="fas fa-dumbbell"></i></span>  
+                                  <span><i class="fas fa-users"></i></span>    
                                 </div>
                             </div> 
                         </div>
@@ -65,7 +65,7 @@
                                 <div class="card-body" style="margin-top:-0.7rem">
                                     <span style="font-size:2rem;">40</span>
                                     <div  style=" margin-top:2rem display:inline-block;" >
-                                        Gyms Manager
+                                        Gym Manager
                                     </div>   
                                 </div>
                                     <div style="display:inline; margin-left:10rem; margin-top:-5.5rem; margin-bottom:2rem;  
@@ -101,7 +101,27 @@
                                       <span><i class="fas fa-users"></i></span>  
                                     </div>
                             </div> 
-                        </div>     
+                        </div> 
+                        <div class="row">
+                            <div class="col-xl-6">
+                                <div class="card mb-4">
+                                    <div class="card-header">
+                                        <i class="fas fa-chart-area me-1"></i>
+                                       Revenu per year
+                                    </div>
+                                    <div class="card-body"><canvas id="myAreaChart" width="100%" height="40"></canvas></div>
+                                </div>
+                            </div>
+                            <div class="col-xl-6">
+                                <div class="card mb-4">
+                                    <div class="card-header">
+                                        <i class="fas fa-chart-bar me-1"></i>
+                                       Package per month
+                                    </div>
+                                    <div class="card-body"><canvas id="myBarChart" width="100%" height="40"></canvas></div>
+                                </div>
+                            </div>
+                        </div>    
                     
             </main>
            

@@ -1,6 +1,7 @@
 @extends('layouts.layout')
 @section('content')
-<x-NavBar.NAVBAR/>
+<x-nav-bar.NAVBAR/>
+
 <x-table.tableitems>
 <x-table-header.table-header>
         membershipTypes  <a  href="{{route('membershipType.create')}}" class="btn btn-primary float-end">Add membershipType </a>
@@ -12,8 +13,8 @@
         <tr>
             <th>Name</th>
             <th>Price</th>
-            <th>Update</th>
-            <th>Delete</th>
+            <th>Action</th>
+            <th>Action</th>
         </tr>
     </thead>
     <tbody>
