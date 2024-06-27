@@ -90,6 +90,4 @@ Route::middleware(['auth'])->name('packagesession.')->prefix('packagesession')->
     Route::delete('/delete', [PackageSessionController::class, 'destroy'])->name('destroy');
 });
 
-Route::get('/register_member', function () {
-    return view('member_register');
-});
+Route::get('/register_member', [MemberController::class, 'registerMemeber']);
