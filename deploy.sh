@@ -1,7 +1,7 @@
 #!/bin/bash
 
 HOST="ftp.my-digitalid.com" # Replace with your cPanel FTP server hostname
-USERNAME="signature@signature.my-digitalid.com" # Replace with your cPanel FTP_username
+USERNAME="signature@gym.my-digitalid.com" # Replace with your cPanel FTP_username
 PASSWORD="mydigitalid_digitalid" # Replace with your cPanel FTP password
 
 TARGETDIR="/" # Replace with the target directory on your cPanel account
