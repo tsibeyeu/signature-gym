@@ -9,7 +9,7 @@
                 <div class="col-xl-3 col-md-6">
                     <div class="card bg-info  text-white mb-4">
                         <div class="card-body " style="margin-top:-0.7rem">
-                            <span style="font-size:2rem;">136.15</span>
+                            <span style="font-size:2rem;">13600.15 ETB</span>
 
                             <div style=" margin-top:2rem; display:inline-block;">
                                 Total Revenue
@@ -20,7 +20,7 @@
                 <div class="col-xl-3 col-md-6">
                     <div class="card bg-success  text-white mb-4">
                         <div class="card-body " style="margin-top:-0.7rem">
-                            <span style="font-size:2rem;">25</span>
+                            <span style="font-size:2rem;">6</span>
                             <div style=" margin-top:2rem; display:inline-block;">
                                 Session
                             </div>
@@ -34,7 +34,7 @@
                 <div class="col-xl-3 col-md-6">
                     <div class="card bg-secondary text-white mb-4">
                         <div class="card-body" style="margin-top:-0.7rem">
-                            <span style="font-size:2rem;">24</span>
+                            <span style="font-size:2rem;">4</span>
 
                             <div style=" margin-top:2rem; display:inline-block;">
                                 Packages
@@ -49,7 +49,7 @@
                 <div class="col-xl-3 col-md-6">
                     <div class="card bg-danger text-white mb-4">
                         <div class="card-body" style="margin-top:-0.7rem">
-                            <span style="font-size:2rem;">50</span>
+                            <span style="font-size:2rem;">150</span>
                             <div style=" margin-top:2rem; display:inline-block;">
                                 Member
                             </div>
@@ -63,7 +63,7 @@
                 <div class="col-xl-3 col-md-6">
                     <div class="card bg-warning text-dark mb-4">
                         <div class="card-body" style="margin-top:-0.7rem">
-                            <span style="font-size:2rem;">40</span>
+                            <span style="font-size:2rem;">2</span>
                             <div style=" margin-top:2rem; display:inline-block;">
                                 Gym Manager
                             </div>
@@ -77,7 +77,7 @@
                 <div class="col-xl-3 col-md-6">
                     <div class="card bg-white text-dark mb-4">
                         <div class="card-body" style="margin-top:-0.7rem">
-                            <span style="font-size:2rem;">60</span>
+                            <span style="font-size:2rem;">5</span>
                             <div style=" margin-top:2rem; display:inline-block;">
                                 Coaches
                             </div>
@@ -88,20 +88,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="col-xl-3 col-md-6">
-                    <div class="card bg-dark text-white mb-4">
-                        <div class="card-body" style="margin-top:-0.7rem">
-                            <span style="font-size:2rem;">100</span>
-                            <div style=" margin-top:2rem; display:inline-block;">
-                                Users
-                            </div>
-                        </div>
-                        <div style="display:inline; margin-left:10rem; margin-top:-5.5rem; margin-bottom:2rem;  
-                                   font-size:2.5rem;">
-                            <span><i class="fas fa-users"></i></span>
-                        </div>
-                    </div>
-                </div>
+
                 <div class="row">
                     <div class="col-xl-6">
                         <div class="card mb-4">
